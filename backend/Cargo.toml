@@ -1,0 +1,27 @@
+[package]
+name = "nexus-backend"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+nexus-core.workspace = true
+nexus-db.workspace = true
+nexus-bot.workspace = true
+serenity.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+reqwest.workspace = true
+dashmap.workspace = true
+rand.workspace = true
+sha2.workspace = true
+hex.workspace = true
+chrono.workspace = true
+axum = { version = "0.7", features = ["ws", "macros"] }
+axum-extra = { version = "0.9", features = ["cookie"] }
+tower-http = { version = "0.5", features = ["fs", "cors", "trace", "set-header", "limit"] }
+futures = "0.3"
+time = "0.3"

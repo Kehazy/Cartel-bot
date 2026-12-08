@@ -1,0 +1,10 @@
+# NEXUS BOT — liste de domaines malveillants (un domaine par ligne, sous-domaines inclus).
+# Les lignes commençant par # sont ignorées. Le fichier est lu au démarrage du bot.
+#
+# En plus de cette liste, NEXUS applique des heuristiques (imitations de marques comme
+# discord/steam/nitro, domaines punycode, liens vers une IP brute, services de traçage d'IP,
+# raccourcisseurs associés à des appâts) et les domaines ajoutés depuis le dashboard
+# (Sécurité > Anti-phishing > domaines supplémentaires).
+#
+# Vous pouvez compléter ce fichier avec une liste communautaire de domaines d'hameçonnage
+# Discord en l'important ici, puis redémarrer le bot.
